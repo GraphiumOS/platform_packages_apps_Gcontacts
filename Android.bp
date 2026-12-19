@@ -1,0 +1,75 @@
+// GraphiumOS Gcontacts (com.graphium.contacts), built from source.
+// Soong port of the Android Studio project that vendor/graphium ships as the
+// prebuilt G_contacts. Installed to system_ext: it uses platform APIs, which product apps
+// may not (PRODUCT_ENFORCE_PRODUCT_PARTITION_INTERFACE). Included by
+// vendor/graphium/config/common.mk.
+
+android_app {
+    name: "Gcontacts",
+    srcs: [
+        "src/**/*.kt",
+        "src/**/*.java",
+        "src_gen/**/*.java",
+    ],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+
+    sdk_version: "current",
+    privileged: true,
+    product_specific: true,
+    min_sdk_version: "24",
+    target_sdk_version: "36",
+
+    overrides: [
+        "Contacts",
+        "G_contacts",
+    ],
+
+    // Same as the Android Studio build (isMinifyEnabled = false).
+    optimize: {
+        enabled: false,
+    },
+
+    kotlincflags: [
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3Api",
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3ExpressiveApi",
+        "-opt-in=androidx.compose.foundation.ExperimentalFoundationApi",
+        "-opt-in=androidx.compose.foundation.layout.ExperimentalLayoutApi",
+    ],
+
+    static_libs: [
+        "androidx.core_core-ktx",
+        "androidx.appcompat_appcompat",
+        "com.google.android.material_material",
+        "androidx.activity_activity-ktx",
+        "androidx.activity_activity-compose",
+        "androidx.compose.animation_animation",
+        "androidx.compose.animation_animation-core",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.material3_material3",
+        "androidx.compose.material_material-icons-extended",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+        "androidx.compose.ui_ui-graphics",
+        "androidx.lifecycle_lifecycle-runtime-ktx",
+        "androidx.lifecycle_lifecycle-runtime-compose",
+        "androidx.lifecycle_lifecycle-viewmodel-ktx",
+        "androidx-constraintlayout_constraintlayout",
+        "androidx.recyclerview_recyclerview",
+        "androidx.annotation_annotation",
+        "androidx.fragment_fragment-ktx",
+        "kotlinx-coroutines-android",
+    ],
+
+    required: [
+        "privapp-permissions_gcontacts",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions_gcontacts",
+    src: "privapp-permissions_com.graphium.contacts.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+    product_specific: true,
+}

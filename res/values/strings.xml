@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Contacts</string>
+    <string name="mobile_prefix">Mobile %1$s</string>
+    <string name="audio_route_speaker">Speaker</string>
+    <string name="audio_route_earpiece">Earpiece</string>
+    <string name="audio_route_bluetooth">Bluetooth</string>
+    <string name="audio_route_wired_headset">Wired Headset</string>
+    <string name="audio_route_wired_or_earpiece">Wired or Earpiece</string>
+    <string name="conference">Conference</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_configs">Configs</string>
+    <string name="block">Block</string>
+    <string name="unblock">Unblock</string>
+    <string name="pick_email">Choose an email address</string>
+    <string name="pick_address">Choose an address</string>
+    <string name="picker_empty">Nothing to choose from</string>
+    <string name="title_create_contact">Create contact</string>
+    <string name="share_contact_title">Share contact</string>
+    <string name="share_as_vcard">vCard file</string>
+    <string name="share_as_text">Text</string>
+    <string name="share_copy">Copy to clipboard</string>
+    <string name="share_copied">Copied</string>
+    <string name="share_nothing">Nothing to share</string>
+    <string name="share_failed">Can\'t share this contact</string>
+</resources>

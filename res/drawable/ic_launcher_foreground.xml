@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle elevation shadow -->
+    <path
+        android:fillColor="#1A1B3B8C"
+        android:pathData="M37,31h34c4.42,0 8,3.58 8,8v34c0,4.42 -3.58,8 -8,8H37c-4.42,0 -8,-3.58 -8,-8V39C29,34.58 32.58,31 37,31z" />
+
+    <!-- White Contact Card -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M37,29h34c4.42,0 8,3.58 8,8v34c0,4.42 -3.58,8 -8,8H37c-4.42,0 -8,-3.58 -8,-8V37C29,32.58 32.58,29 37,29z" />
+
+    <!-- Soft Pastel Avatar Halo -->
+    <path
+        android:fillColor="#FFD4DEF7"
+        android:pathData="M54,35A19,19 0,1 1,54 73A19,19 0,1 1,54 35z" />
+
+    <!-- Contact Head -->
+    <path
+        android:fillColor="#FF2B5CE6"
+        android:pathData="M54,41A7,7 0,1 1,54 55A7,7 0,1 1,54 41z" />
+
+    <!-- Contact Shoulders -->
+    <path
+        android:fillColor="#FF1B3FA8"
+        android:pathData="M41,66.5C41,60.2 46.8,57 54,57s13,3.2 13,9.5v1.5c-3.5,3.1 -8.1,5 -13,5s-9.5,-1.9 -13,-5V66.5z" />
+
+    <!-- Bright Accent Dot on Card Corner -->
+    <path
+        android:fillColor="#FF5B82F6"
+        android:pathData="M71,34A3,3 0,1 1,71 40A3,3 0,1 1,71 34z" />
+</vector>

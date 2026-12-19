@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <privapp-permissions package="com.graphium.contacts">
+        <!-- All accounts with contacts, not only those visible to this app. -->
+        <permission name="android.permission.GET_ACCOUNTS_PRIVILEGED" />
+    </privapp-permissions>
+</permissions>
